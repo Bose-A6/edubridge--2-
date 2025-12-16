@@ -1,0 +1,7 @@
+{
+  "name": "EduBridge",
+  "description": "An intelligent educational platform featuring personalized dashboards, interactive quizzes, and a context-aware AI tutor powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
